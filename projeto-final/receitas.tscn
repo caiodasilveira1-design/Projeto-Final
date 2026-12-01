@@ -10,10 +10,10 @@ texture = ExtResource("1_6jfok")
 script = ExtResource("2_qa5b1")
 
 [node name="voltar" type="Button" parent="." unique_id=2005609072]
-offset_left = 1064.1421
+offset_left = 797.2556
 offset_top = 551.1249
-offset_right = 1119.1421
-offset_bottom = 582.1249
+offset_right = 1274.073
+offset_bottom = 706.7842
 text = "Voltar
 "
 
